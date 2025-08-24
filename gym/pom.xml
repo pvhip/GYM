@@ -8,7 +8,7 @@
         <version>3.5.3</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.lht</groupId>
+    <groupId>com.pvh</groupId>
     <artifactId>gym</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>gym</name>
@@ -55,6 +55,13 @@
             <version>9.3.0</version>
         </dependency>
 
+        <!-- Cloud -->
+        <dependency>
+            <groupId>com.cloudinary</groupId>
+            <artifactId>cloudinary-http44</artifactId>
+            <version>1.29.0</version>
+        </dependency>
+        
         <!-- Test -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -96,6 +103,41 @@
             <artifactId>jakarta.persistence</artifactId>
             <version>2.2.3</version>
         </dependency>
+        <!--security-->
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-web</artifactId>
+            <version>6.3.4</version>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.security</groupId>
+            <artifactId>spring-security-config</artifactId>
+            <version>6.3.4</version>
+        </dependency>
+        <dependency>
+            <groupId>org.thymeleaf.extras</groupId>
+            <artifactId>thymeleaf-extras-springsecurity6</artifactId>
+            <version>3.1.2.RELEASE</version>
+        </dependency>
+        
+        <dependency>
+            <groupId>com.nimbusds</groupId>
+            <artifactId>nimbus-jose-jwt</artifactId>
+            <version>10.1</version>
+        </dependency>
+        
+        <!-- Xuất file Ex, PDF -->
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+        <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi-ooxml</artifactId>
+            <version>5.2.5</version>
+        </dependency>
+
     </dependencies>
 
     <build>
@@ -107,10 +149,10 @@
         </plugins>
     </build>
 
-<!-- tắt port 8080 đang chạy ngầm
-Mở cmd trên máy và truyền 2 lệnh sau vào
-Lệnh kiểm trả: netstat -ano | findstr :8080
-VD: TCP 127.0.0.1:8080 0.0.0.0:0 LISTENING 12345
-Lệnh tắt port: taskkill /PID <mã LISTENING> /F-->
+    <!-- tắt port 8080 đang chạy ngầm
+    Mở cmd trên máy và truyền 2 lệnh sau vào
+    Lệnh kiểm trả: netstat -ano | findstr :8080
+    VD: TCP 127.0.0.1:8080 0.0.0.0:0 LISTENING 12345
+    Lệnh tắt port: taskkill /PID <mã LISTENING> /F-->
 
 </project>
